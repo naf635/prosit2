@@ -1,0 +1,29 @@
+import java.util.List;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+
+            SocieteArrayList s = new SocieteArrayList();
+            s.ajouterEmploye(new Employe(3, "Ben", "IT", "B",4));
+            s.ajouterEmploye(new Employe(1, "Zied", "RH", "A",4));
+            s.ajouterEmploye(new Employe(2, "Amine", "IT", "A",5));
+            s.ajouterEmploye(new Employe(4, "Sara", "IT", "A",5));
+
+            System.out.println("--- tri par id");
+            s.trierEmployeParId();
+            s.displayEmploye();
+
+            System.out.println("--- tri departement, grade, nom");
+            s.trierEmployeParNomDépartementEtGrade();
+            s.displayEmploye();
+
+            System.out.println("--- departement IT");
+            List<Employe> et = s.rechercherParDepartement("IT");
+            for (Employe e : et) {
+                System.out.println(e);
+
+    }
+}
+}
