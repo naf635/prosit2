@@ -22,8 +22,20 @@ public class Main {
             System.out.println("--- departement IT");
             List<Employe> et = s.rechercherParDepartement("IT");
             for (Employe e : et) {
-                System.out.println(e);
+                    System.out.println(e);
 
-    }
+
+           }
+            DepartementHashSet dh = new DepartementHashSet();
+            dh.ajouterDepartement(new Departement(3, "IT", 20));
+            dh.ajouterDepartement(new Departement(1, "RH", 5));
+            dh.ajouterDepartement(new Departement(2, "IT", 8));
+            dh.ajouterDepartement(new Departement(1, "RH", 99));   // doublon : même id et même nom
+
+            dh.afficherDepartements();
+            dh.trierDepartementsParId();
+            dh.trierDepartementsParNomEtNombreEmployes();
+            System.out.println(dh.rechercherDepartement("IT"));
+            System.out.println(dh.rechercherDepartement(new Departement(1, "RH", 0)));
 }
 }
